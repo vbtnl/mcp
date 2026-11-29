@@ -90,7 +90,7 @@ How a project works:
 
 - **Draft and production.** The agent builds on a draft address. Production changes only when it publishes.
 - **Numbered releases.** Every publish is a new version, and production can be rolled back to any earlier one.
-- **Database and secrets.** Postgres with separate draft and production databases. Secrets reach the app as environment variables.
+- **Database and secrets.** Postgres with separate draft and production databases. Secrets reach the app as environment variables. You type their values in the vbtnl dashboard, not in the chat: the agent asks for them by name, and the values stay out of the conversation.
 - **Production data stays away from the agent.** Reading production data is off by default, and changing it needs a second permission from the owner. Production logs come masked.
 
 ## Tools
@@ -103,7 +103,8 @@ In Claude, tools that only read run without a question. Tools that change or del
 | Files | `list_files`, `read_file`, `write_file`, `write_files`, `edit_file`, `delete_file`, `search` |
 | Running code | `exec`, `add_package`, `restart_app`, `run_job`, `get_job_result` |
 | Publishing | `publish`, `get_release`, `rollback`, `get_build_logs` |
-| Data and settings | `add_database`, `run_sql`, `run_sql_write`, `describe_database`, `set_secrets`, `get_logs` |
+| Data and settings | `add_database`, `run_sql`, `run_sql_write`, `describe_database`, `get_logs` |
+| Secrets | `request_secrets`, `generate_secrets`, `remove_secrets` |
 
 What each tool does: [vbtnl.com/docs/mcp-tools](https://vbtnl.com/docs/mcp-tools).
 
