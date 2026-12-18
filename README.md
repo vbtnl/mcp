@@ -116,6 +116,19 @@ What each tool does: [vbtnl.com/docs/mcp-tools](https://vbtnl.com/docs/mcp-tools
 | Pro | $19 a month | 3 |
 | Max | $49 a month | 10 |
 
+## Guides
+
+- [Add an MCP server to Claude Code](https://vbtnl.com/blog/how-to/add-mcp-server-to-claude-code): local and remote servers, scopes, `.mcp.json`, OAuth sign-in and common errors.
+- [Build a Telegram bot with Claude Code and deploy it for free](https://vbtnl.com/blog/how-to/deploy-telegram-bot-free-claude-code): BotFather token, a webhook with a secret token, full Python code.
+
+## How vbtnl compares
+
+vbtnl has no editor of its own: you build in the AI client you already use, and vbtnl runs and hosts the result. If you are choosing between that and an app builder, these comparisons cover free plans, prices, backend and code ownership:
+
+- [Lovable alternatives](https://vbtnl.com/blog/comparisons/lovable-alternatives)
+- [Replit alternatives](https://vbtnl.com/blog/comparisons/replit-alternatives)
+- [Base44 alternatives](https://vbtnl.com/blog/comparisons/base44-alternatives)
+
 ## Links
 
 - Website: [vbtnl.com](https://vbtnl.com)
